@@ -1,1 +1,2 @@
-# lab-experiment
+#Conflict Branch
+This branch contains updated project information.
